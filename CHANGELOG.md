@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-27)
+## Unreleased (2026-12-29)
 
 <section class="bug-fixes">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`71ca8fc`](https://github.com/stdlib-js/stdlib/commit/71ca8fca0c1cc8811dbdf6716f3e0fed1fe23ca8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/mgf` [(#17993)](https://github.com/stdlib-js/stdlib/pull/17993) _(by Raj Prakash)_
 -   [`aa34988`](https://github.com/stdlib-js/stdlib/commit/aa34988223e5c8ce3715be49694e347aea927034) - **fix:** return `NaN` for `p` outside `[0,1]` in C implementation of `stats/base/dists/bernoulli/mgf` [(#16902)](https://github.com/stdlib-js/stdlib/pull/16902) _(by Anshu Raj Bisoyi)_
 -   [`6a9f5d8`](https://github.com/stdlib-js/stdlib/commit/6a9f5d82efd7f8d61dbaa82c022a416bdb508d3d) - **test:** migrate `stats/base/dists/bernoulli/mgf` to ULP-based testing [(#15407)](https://github.com/stdlib-js/stdlib/pull/15407) _(by Divyanshu)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
@@ -37,12 +38,13 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Anshu Raj Bisoyi
 -   Athan Reines
 -   Divyanshu
 -   Philipp Burckhardt
+-   Raj Prakash
 
 </section>
 
